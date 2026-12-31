@@ -420,4 +420,4 @@ class ScoutingApp(toga.App):
 
 
 def main():
-    return ScoutingApp()
+    return ScoutingApp(icon="resources/9445_icon")

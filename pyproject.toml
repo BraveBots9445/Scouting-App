@@ -7,12 +7,14 @@ version = "0.0.1"
 url = "https://team9445.com"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
-author = "Jaxon Boguske"
-author_email = "jaxonboguske@usd204.net"
+authors = [
+    { name = "Jaxon Boguske", email = "jaxonboguske@usd204.net" },
+]
 
 [tool.briefcase.app.scoutingapp]
 formal_name = "Scouting App"
 description = "Scouting app for 9445, The Brave Bots"
+icon = "src/scoutingapp/resources/9445_icon"
 long_description = """More details about the app should go here.
 """
 sources = [
